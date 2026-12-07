@@ -18,7 +18,7 @@ The games are teaching toys, not models: speeds, numbers and odds are tuned for 
 Everything runs on your own computer; nothing is uploaded. High scores (top ten per game) are kept in
 `~/Library/Application Support/Bio Arcade/scores.json`.
 
-Part of Paul H. Kim's offline tools: https://paul-h-kim.com
+Play it in your browser or download the Mac app: https://paul-h-kim.com/software/bio-arcade
 
 ## Run it
 

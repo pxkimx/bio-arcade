@@ -5,9 +5,16 @@
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-  // The page holds this open; when the window closes the server notices and quits (see lifecycle.py).
-  try { if (location.protocol.startsWith("http")) new EventSource("/api/window"); } catch (e) { /* not fatal */ }
-  fetch("/api/health").then((r) => r.json()).then((j) => { $("#version").textContent = `Bio Arcade ${j.version}`; }).catch(() => {});
+  // As the desktop app the page talks to its own local server; on a website it runs alone and keeps scores in this browser.
+  const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && !document.documentElement.dataset.web;
+  if (LOCAL) {
+    // The page holds this open; when the window closes the server notices and quits (see lifecycle.py).
+    try { new EventSource("/api/window"); } catch (e) { /* not fatal */ }
+    fetch("/api/health").then((r) => r.json()).then((j) => { $("#version").textContent = `Bio Arcade ${j.version}`; }).catch(() => {});
+  } else {
+    document.querySelectorAll("[data-local-only]").forEach((el) => el.remove());
+    document.querySelectorAll("[data-web-only]").forEach((el) => (el.hidden = false));
+  }
 
   /* ---------------- theme + sound ---------------- */
   function setTheme(t) {
@@ -24,12 +31,13 @@
   let SCORES = {};
   const LOCAL = "bioarcade.scores";
   async function loadScores() {
-    try { SCORES = await (await fetch("/api/scores")).json(); }
+    try { if (!LOCAL) throw new Error("web"); SCORES = await (await fetch("/api/scores")).json(); }
     catch (e) { try { SCORES = JSON.parse(localStorage.getItem(LOCAL) || "{}"); } catch (e2) { SCORES = {}; } }
     return SCORES;
   }
   async function saveScore(game, name, score, mode) {
     try {
+      if (!LOCAL) throw new Error("web");
       const r = await fetch("/api/scores", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, name, score, mode }) });
       const j = await r.json(); if (!r.ok) throw new Error(j.error);
       SCORES[game] = j.table; return j.rank;
