@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+.DS_Store
+*.app/
+*.zip
+dist/
+build/
+.claude/
+scores.json

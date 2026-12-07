@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bio Arcade</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>
+  // theme before first paint
+  try { var t = localStorage.getItem("bioarcade.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<header id="top">
+  <a class="brand" href="#arcade" data-view="arcade">
+    <svg viewBox="0 0 32 32" class="brand-mark" aria-hidden="true"><use href="#ico-brand"/></svg>
+    <span class="brand-name">Bio<b>Arcade</b></span>
+  </a>
+  <nav id="tabs" role="tablist">
+    <a href="#arcade" data-view="arcade" class="tab">Arcade</a>
+    <a href="#scores" data-view="scores" class="tab">High scores</a>
+    <a href="#about" data-view="about" class="tab">About</a>
+  </nav>
+  <div class="top-right">
+    <button id="sound" class="icon-btn" title="Sound on/off" aria-label="Sound on/off"><span class="snd-on">♪</span><span class="snd-off">♪̸</span></button>
+    <div class="theme-pill" role="group" aria-label="Theme">
+      <button data-theme-set="light" title="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g></svg>Light</button>
+      <button data-theme-set="dark" title="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>Dark</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ARCADE -->
+  <section id="view-arcade" class="view">
+    <div class="hero">
+      <div class="kicker">7 cabinets · insert no coins</div>
+      <h1>Play the cell.</h1>
+      <p class="lede">Arcade games where the biology <em>is</em> the rule book. Decode, replicate, swim, defend, fold and divide — then read what really happens.</p>
+    </div>
+    <div id="cabinets" class="cabinets"></div>
+  </section>
+
+  <!-- GAME -->
+  <section id="view-game" class="view" hidden>
+    <div class="game-bar">
+      <button class="ghost" id="back">← Arcade</button>
+      <div class="game-title"><span id="g-kicker" class="kicker"></span><h2 id="g-title"></h2></div>
+      <div id="hud" class="hud"></div>
+    </div>
+    <div id="stage" class="stage">
+      <canvas id="game" width="960" height="600"></canvas>
+      <div id="toasts" class="toasts" aria-live="polite"></div>
+
+      <div id="ov-start" class="overlay">
+        <div class="card wide">
+          <div class="kicker" id="s-kicker"></div>
+          <h2 id="s-title"></h2>
+          <div class="cols">
+            <div>
+              <h3>How to play</h3>
+              <div id="s-howto" class="prose"></div>
+            </div>
+            <div>
+              <h3>Controls</h3>
+              <table id="s-controls" class="controls"></table>
+              <div id="s-modes-wrap"><h3>Mode</h3><div id="s-modes" class="seg"></div></div>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="primary" id="s-go">Start <kbd>Enter</kbd></button>
+            <button class="ghost" id="s-bio">The real biology</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="ov-pause" class="overlay" hidden>
+        <div class="card">
+          <div class="kicker">Paused</div>
+          <h2>Cell cycle arrested</h2>
+          <div class="actions">
+            <button class="primary" id="p-resume">Resume <kbd>P</kbd></button>
+            <button class="ghost" id="p-restart">Restart</button>
+            <button class="ghost" id="p-quit">Quit to arcade</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="ov-over" class="overlay" hidden>
+        <div class="card wide">
+          <div class="cols">
+            <div>
+              <div class="kicker" id="o-kicker">Game over</div>
+              <h2 id="o-title"></h2>
+              <div class="big-score"><span id="o-score">0</span><small>points</small></div>
+              <ul id="o-lines" class="stat-lines"></ul>
+              <form id="o-form" class="initials" autocomplete="off">
+                <label for="o-name">Your initials</label>
+                <input id="o-name" maxlength="3" spellcheck="false" placeholder="AAA">
+                <button class="primary" type="submit">Save score</button>
+              </form>
+              <div id="o-rank" class="rank" hidden></div>
+              <div class="actions">
+                <button class="primary" id="o-again">Play again <kbd>Enter</kbd></button>
+                <button class="ghost" id="o-quit">Arcade</button>
+              </div>
+            </div>
+            <div class="bio-card">
+              <div class="kicker">The real biology</div>
+              <div id="o-bio" class="prose"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ov-bio" class="overlay" hidden>
+        <div class="card wide">
+          <div class="kicker">The real biology</div>
+          <h2 id="b-title"></h2>
+          <div id="b-body" class="prose cols-text"></div>
+          <div class="actions"><button class="primary" id="b-close">Back</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCORES -->
+  <section id="view-scores" class="view" hidden>
+    <div class="hero small">
+      <div class="kicker">Hall of fame</div>
+      <h1>High scores</h1>
+      <p class="lede">Top ten for each cabinet, saved on this computer only.</p>
+    </div>
+    <div id="score-boards" class="score-boards"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="view-about" class="view" hidden>
+    <div class="hero small">
+      <div class="kicker">About</div>
+      <h1>Rules borrowed from cells</h1>
+    </div>
+    <div class="prose about">
+      <p>Every game in Bio Arcade turns one piece of real cell or molecular biology into the game's core rule: the genetic code decides which tRNA is right, base pairing decides which nucleotide fits, a bacterium can only run or tumble, phages evolve past the defences you build, antibodies only stick to the shape they match, a cell may only divide once every chromosome is attached to both poles, and a protein is scored by how well it buries its hydrophobic residues.</p>
+      <p>After each game, <b>The real biology</b> explains what the game simplified and what actually happens in a cell. The games are teaching toys, not models: speeds, numbers and odds are tuned for play.</p>
+      <p>Everything runs on this computer. High scores are kept in <code>~/Library/Application Support/Bio Arcade/scores.json</code>. Close the window and the app quits.</p>
+      <p class="dim">Keys work everywhere: <kbd>P</kbd> or <kbd>Esc</kbd> pauses, <kbd>Enter</kbd> starts, <kbd>M</kbd> mutes.</p>
+      <p class="dim" id="version"></p>
+    </div>
+  </section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ico-brand" viewBox="0 0 32 32">
+    <rect x="2" y="2" width="28" height="28" rx="8" fill="var(--accent)" opacity=".16"/>
+    <path d="M10 6c0 6 12 6 12 10s-12 4-12 10M22 6c0 6-12 6-12 10s12 4 12 10" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M12 9.5h8M12 22.5h8M14 16h4" stroke="var(--accent2)" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<script src="engine.js"></script>
+<script src="games/ribosome.js"></script>
+<script src="games/polymerase.js"></script>
+<script src="games/tumble.js"></script>
+<script src="games/phage.js"></script>
+<script src="games/antibody.js"></script>
+<script src="games/spindle.js"></script>
+<script src="games/fold.js"></script>
+<script src="bg.js"></script>
+<script src="shell.js"></script>
+</body>
+</html>
