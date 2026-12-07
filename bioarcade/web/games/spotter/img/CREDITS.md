@@ -1,6 +1,6 @@
 # Slide Spotter image credits
 
-These micrographs are from Wikimedia Commons. They are **not** under the project's MIT licence; each keeps the licence shown. CC BY-SA images may be reused under the same licence with attribution. They were resized and recompressed for the game; the game also rotates, flips and crops them on screen.
+These micrographs are from Wikimedia Commons. They are **not** under the project's MIT licence; each keeps the licence shown. CC BY and CC BY-SA images may be reused with attribution (CC BY-SA under the same licence). They were resized and recompressed for the game; the game also rotates, flips and crops them on screen.
 
 | File | Shows | Author · licence | Source |
 |---|---|---|---|
@@ -52,3 +52,61 @@ These micrographs are from Wikimedia Commons. They are **not** under the project
 | 45-glomerulus.jpg | glomerulus (H&E) | Microlifeart · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lovely_heart.jpg |
 | 47-pseudostratified.jpg | pseudostratified (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915091897).jpg |
 | 48-pseudostratified.jpg | pseudostratified (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(41783111911).jpg |
+| m005-neutrophil.jpg | neutrophil (Giemsa) | Graham Beards · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Neutrophils.jpg |
+| m007-neutrophil.jpg | neutrophil (Giemsa) | Animalculist · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Neutrophils_with_segmented_nuclei.jpg |
+| m012-band.jpg | band (Wright) | Bobjgalindo · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Band_neutrophil.JPG |
+| m015-band.jpg | band (May-Grünwald-Giemsa) | DaFerRod · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cayado_con_granulaci%C3%B3n_t%C3%B3xica.jpg |
+| m018-eosinophil.jpg | eosinophil (Giemsa) | Graham Beards · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Eosinophil_2.jpg |
+| m020-eosinophil.jpg | eosinophil (Romanowsky) | Makysm · CC0 | https://commons.wikimedia.org/wiki/File:Eosinophil_(cell).jpg |
+| m023-eosinophil.jpg | eosinophil (Wright) | Iceclanl · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Eosinophil,_Red_Blood_Cells,_Platelets.JPG |
+| m024-eosinophil.jpg | eosinophil (Wright) | Ed Uthman · CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Eosinophils_in_peripheral_blood.jpg |
+| m227-eosinophil.jpg | eosinophil (May-Grünwald-Giemsa) | David Csaba L. · Public domain | https://commons.wikimedia.org/wiki/File:Eosinophil_and_polymorphonuclear_neutrophil.jpg |
+| m025-basophil.jpg | basophil (Giemsa) | Animalculist · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Basophil_in_blood.jpg |
+| m026-basophil.jpg | basophil (Romanowsky) | Makysm · CC0 | https://commons.wikimedia.org/wiki/File:Basophil_(cell).jpg |
+| m035-lymphocyte.jpg | lymphocyte (Wright) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Blood-lymphocytes3.jpg |
+| m038-monocyte.jpg | monocyte (Giemsa) | Animalculist · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Monocyte_in_blood.jpg |
+| m039-monocyte.jpg | monocyte (Romanowsky) | Makysm · CC0 | https://commons.wikimedia.org/wiki/File:Monocyte_(cell).jpg |
+| m042-platelet.jpg | platelet (Giemsa) | Graham Beards · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Platelets2.JPG |
+| m044-platelet.jpg | platelet (Wright) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Blood2.jpg |
+| m045-erythrocyte.jpg | erythrocyte (Wright) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Blood3.jpg |
+| m054-sickle.jpg | sickle (Giemsa) | Keith Chambers · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sickle_Cell_Blood_Smear.JPG |
+| m058-sickle.jpg | sickle (Wright) | Gregory Kato · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Red_Blood_Cells_in_Sickle_Cell_Disease.jpg |
+| m059-plasmodium.jpg | plasmodium (Giemsa) | Graham Beards · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Malaria_falciparum_ring_forms.jpg |
+| m065-plasmodium.jpg | plasmodium (Giemsa) | MichaelZahniser · Public domain | https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_(malaria)_parasite_in_blood.jpg |
+| m067-plasmodium.jpg | plasmodium (Giemsa) | Ernst Hempelmann · Public domain | https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_in_Red_Blood_Cells.jpg |
+| m075-skeletal.jpg | skeletal (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Skeletal_Muscle_Fibers_(40153601630).jpg |
+| m077-skeletal.jpg | skeletal (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Skeletal_Muscle_Fibers_(28089113308).jpg |
+| m078-skeletal.jpg | skeletal (H&E) | Ganímedes (Andrea Mazza) · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG |
+| m088-smooth.jpg | smooth (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Smooth_(41894249891).jpg |
+| m095-hepatocyte.jpg | hepatocyte (H&E) | Jpogi · Public domain | https://commons.wikimedia.org/wiki/File:Sinusoid.JPG |
+| m101-adipocyte.jpg | adipocyte (H&E) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Adipose5.jpg |
+| m105-adipocyte.jpg | adipocyte (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066513704).jpg |
+| m106-adipocyte.jpg | adipocyte (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissues_Adipose_(26915768267).jpg |
+| m110-goblet.jpg | goblet (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(41723124791).jpg |
+| m112-goblet.jpg | goblet (H&E) | Mikael Häggström, M.D. · CC0 | https://commons.wikimedia.org/wiki/File:Histology_of_a_normal_colonic_mucosal_epithelium.jpg |
+| m121-squamous.jpg | squamous (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(41994229312).jpg |
+| m122-squamous.jpg | squamous (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230837610).jpg |
+| m128-chondrocyte.jpg | chondrocyte (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336187).jpg |
+| m132-chondrocyte.jpg | chondrocyte (H&E) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cartilage_hyaline3.jpg |
+| m135-chondrocyte.jpg | chondrocyte (stain not stated) | Ganímedes (Andrea Mazza) · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cartilage01.JPG |
+| m136-osteocyte.jpg | osteocyte (unstained ground section) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978304920).jpg |
+| m137-osteocyte.jpg | osteocyte (unstained ground section) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(41068141944).jpg |
+| m144-neuron.jpg | neuron (stain not stated) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850342).jpg |
+| m150-purkinje.jpg | purkinje (H&E) | Falty14 · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Purky%C5%88ove_neur%C3%B3ny,_Purkinje_cell_-_cerebellum.jpg |
+| m154-purkinje.jpg | purkinje (luxol fast blue) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Cerebellum_Cross_Section_Ganglionic_Layer_(42040994542).jpg |
+| m166-elastic-cartilage.jpg | elastic_cartilage (elastic stain) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cartilage_elastic1.jpg |
+| m168-elastic-cartilage.jpg | elastic_cartilage (elastic stain) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855667991).jpg |
+| m171-transitional.jpg | transitional (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(27025225607).jpg |
+| m172-transitional.jpg | transitional (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(41850592372).jpg |
+| m176-simple-cuboidal.jpg | simple_cuboidal (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(41681552782).jpg |
+| m180-dense-regular.jpg | dense_regular (stain not stated) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Connective_Tissue_White_Fibrous_Connective_(26987100397).jpg |
+| m182-dense-regular.jpg | dense_regular (H&E) | Echinaceapallida · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dense_regular1.jpg |
+| m185-thyroid.jpg | thyroid (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:Follicular_Arrangement_of_the_Human_Thyroid_Gland_(47435785522).jpg |
+| m187-thyroid.jpg | thyroid (H&E) | Andrea Mazza · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tiroides_01_400X.JPG |
+| m188-thyroid.jpg | thyroid (trichrome) | Lazar.zenit · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Thyroid_gland_microscope.jpg |
+| m191-pancreatic-islet.jpg | pancreatic_islet (H&E) | Berkshire Community College Bioscience Image Library · CC0 | https://commons.wikimedia.org/wiki/File:The_Endocrine_and_Exocrine_Pancreas_(47725286761).jpg |
+| m199-alveoli.jpg | alveoli (H&E) | Jpogi · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Alveolar_sac.JPG |
+| m200-alveoli.jpg | alveoli (H&E) | Jpogi · Public domain | https://commons.wikimedia.org/wiki/File:Alveolar_duct2.JPG |
+| m216-hair-follicle.jpg | hair_follicle (H&E) | Pathologist without beard · CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Skin_section.jpg |
+| m218-hair-follicle.jpg | hair_follicle (H&E) | Ganímedes (Andrea Mazza) · CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pilosus_folicle_transv_400.JPG |
+| m219-hair-follicle.jpg | hair_follicle (stain not stated) | Lazar.zenit · CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Scalp_cross_section_(negro).jpg |

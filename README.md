@@ -12,8 +12,8 @@ Nine arcade games where a piece of real biology is the core rule. Each game ends
 | 5 | **Antibody Lock** | A shooter where an antibody only binds the epitope shape it matches, with affinity maturation, class switching and antigenic drift. |
 | 6 | **Spindle Snap** | Attach every chromosome to both spindle poles, then trigger anaphase only when the checkpoint is satisfied. |
 | 7 | **Hydrophobic Collapse** | Fold a protein on a lattice as it leaves the ribosome, burying hydrophobic residues together (the HP model). |
-| 8 | **Slide Spotter** | Name the cell under the eyepiece from real micrographs (blood and marrow smears, tissue sections) before the countdown runs out; look-alike cells become the wrong answers as you level up. |
-| 9 | **The Grant Ladder** | A quiz show: fifteen biology questions climb a ladder to a $1,000,000 research grant, with two safe havens, three lifelines and a walk-away option. |
+| 8 | **Slide Spotter** | Name the cell or tissue under the eyepiece in 106 real micrographs (blood and marrow smears, tissue sections; 34 types) before the countdown runs out; look-alike cells become the wrong answers as you level up. |
+| 9 | **The Grant Ladder** | A 3D quiz-show studio with its own synthesized score: fifteen biology questions climb a ladder to a $1,000,000 research grant, with two safe havens, three lifelines and a walk-away option. |
 
 The games are teaching toys, not models: speeds, numbers and odds are tuned for play.
 
