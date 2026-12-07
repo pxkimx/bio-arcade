@@ -56,7 +56,7 @@ class ServerTest(unittest.TestCase):
         from bioarcade import __version__
         self.assertEqual(json.loads(self.get("/api/health")[1])["version"], __version__)
         self.assertIn(b"Bio Arcade", self.get("/")[1])
-        for g in ["ribosome", "polymerase", "tumble", "phage", "antibody", "spindle", "fold"]:
+        for g in ["ribosome", "polymerase", "tumble", "phage", "antibody", "spindle", "fold", "spotter", "quizshow"]:
             self.assertIn(f"games/{g}.js".encode(), self.get("/")[1])
 
     def test_scores_round_trip_and_ranking(self):

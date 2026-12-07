@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 WEB = HERE / "web"
 DEFAULT_PORT = 8804
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
-         ".svg": "image/svg+xml", ".png": "image/png", ".ico": "image/x-icon", ".json": "application/json"}
+         ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".ico": "image/x-icon", ".json": "application/json"}
 LIFE: Lifecycle | None = None
 SCORES = Scores()
 

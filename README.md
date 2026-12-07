@@ -1,6 +1,6 @@
 # Bio Arcade
 
-Seven arcade games where a piece of real cell and molecular biology is the core rule. Each game ends with a short
+Nine arcade games where a piece of real biology is the core rule. Each game ends with a short
 **The real biology** card explaining what actually happens in a cell and what the game simplified.
 
 | # | Game | The rule borrowed from biology |
@@ -12,6 +12,8 @@ Seven arcade games where a piece of real cell and molecular biology is the core 
 | 5 | **Antibody Lock** | A shooter where an antibody only binds the epitope shape it matches, with affinity maturation, class switching and antigenic drift. |
 | 6 | **Spindle Snap** | Attach every chromosome to both spindle poles, then trigger anaphase only when the checkpoint is satisfied. |
 | 7 | **Hydrophobic Collapse** | Fold a protein on a lattice as it leaves the ribosome, burying hydrophobic residues together (the HP model). |
+| 8 | **Slide Spotter** | Name the cell under the eyepiece from real micrographs (blood and marrow smears, tissue sections) before the countdown runs out; look-alike cells become the wrong answers as you level up. |
+| 9 | **The Grant Ladder** | A quiz show: fifteen biology questions climb a ladder to a $1,000,000 research grant, with two safe havens, three lifelines and a walk-away option. |
 
 The games are teaching toys, not models: speeds, numbers and odds are tuned for play.
 
@@ -46,4 +48,6 @@ Everything draws in a 960 × 600 space; see `engine.js` for the API and `games/r
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+Code: MIT, see [LICENSE](LICENSE).
+
+The micrographs in `bioarcade/web/games/spotter/img/` are not covered by the MIT licence. They come from Wikimedia Commons and each keeps its own licence (public domain/CC0, CC BY or CC BY-SA); authors, licences and source pages are listed in [CREDITS.md](bioarcade/web/games/spotter/img/CREDITS.md) and shown in the game.

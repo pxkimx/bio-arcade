@@ -31,7 +31,8 @@ var performance = { now: function () { return Date.now(); } };
 var console = { log: print, error: function (e) { print("console.error: " + e); errors++; }, warn: print };
 var errors = 0;
 load(WEB + "/engine.js");
-var files = ["ribosome", "polymerase", "tumble", "phage", "antibody", "spindle", "fold"];
+try { load(WEB + "/games/spotter/manifest.js"); } catch (e) { print("LOAD FAIL spotter manifest: " + e); errors++; }
+var files = ["ribosome", "polymerase", "tumble", "phage", "antibody", "spindle", "fold", "spotter", "quizshow"];
 for (var i = 0; i < files.length; i++) { if (ONLY && files[i] !== ONLY) continue; try { load(WEB + "/games/" + files[i] + ".js"); } catch (e) { print("LOAD FAIL " + files[i] + ": " + e + "\n" + (e.stack || "")); errors++; } }
 var BA = window.BioArcade, U = BA.U;
 var KEYS = ["arrowleft", "arrowright", "arrowup", "arrowdown", " ", "enter", "1", "2", "3", "4", "5", "6", "a", "c", "g", "t", "u", "s", "d", "w", "q", "e", "x", "z", "f", "l", "shift", "backspace", "tab"];
