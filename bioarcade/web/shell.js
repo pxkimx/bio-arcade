@@ -6,8 +6,8 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   // As the desktop app the page talks to its own local server; on a website it runs alone and keeps scores in this browser.
-  const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && !document.documentElement.dataset.web;
-  if (LOCAL) {
+  const ON_SERVER = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && !document.documentElement.dataset.web;
+  if (ON_SERVER) {
     // The page holds this open; when the window closes the server notices and quits (see lifecycle.py).
     try { new EventSource("/api/window"); } catch (e) { /* not fatal */ }
     fetch("/api/health").then((r) => r.json()).then((j) => { $("#version").textContent = `Bio Arcade ${j.version}`; }).catch(() => {});
@@ -29,22 +29,22 @@
 
   /* ---------------- scores ---------------- */
   let SCORES = {};
-  const LOCAL = "bioarcade.scores";
+  const STORE_KEY = "bioarcade.scores";
   async function loadScores() {
-    try { if (!LOCAL) throw new Error("web"); SCORES = await (await fetch("/api/scores")).json(); }
-    catch (e) { try { SCORES = JSON.parse(localStorage.getItem(LOCAL) || "{}"); } catch (e2) { SCORES = {}; } }
+    try { if (!ON_SERVER) throw new Error("web"); SCORES = await (await fetch("/api/scores")).json(); }
+    catch (e) { try { SCORES = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch (e2) { SCORES = {}; } }
     return SCORES;
   }
   async function saveScore(game, name, score, mode) {
     try {
-      if (!LOCAL) throw new Error("web");
+      if (!ON_SERVER) throw new Error("web");
       const r = await fetch("/api/scores", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, name, score, mode }) });
       const j = await r.json(); if (!r.ok) throw new Error(j.error);
       SCORES[game] = j.table; return j.rank;
     } catch (e) { // offline fallback: keep it in this browser
       const t = (SCORES[game] || []).concat([{ name, score, mode, date: new Date().toISOString().slice(0, 10), _new: 1 }]).sort((a, b) => b.score - a.score).slice(0, 10);
       const rank = t.findIndex((r) => r._new) + 1; t.forEach((r) => delete r._new); SCORES[game] = t;
-      try { localStorage.setItem(LOCAL, JSON.stringify(SCORES)); } catch (e2) {}
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(SCORES)); } catch (e2) {}
       return rank;
     }
   }
